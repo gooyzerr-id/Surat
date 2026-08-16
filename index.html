@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surat Kecil Untuk Chilll 💌</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;
+  background:linear-gradient(135deg,#fff0f6,#f7edff,#fff8ef);
+  color:#5a4050;min-height:100vh;overflow-x:hidden
+}
+body:before,body:after{content:"♡";position:fixed;font-size:110px;color:#ffffff55;z-index:-1}
+body:before{left:-20px;top:8%}.body:after{right:-20px;bottom:5%}
+.container{max-width:760px;margin:auto;padding:22px 15px 50px}
+.hero{
+  text-align:center;padding:28px 18px;border-radius:28px;
+  background:#ffffffcc;backdrop-filter:blur(10px);
+  box-shadow:0 15px 45px #8b587020;border:1px solid #fff
+}
+.badge{display:inline-block;background:#ff8fb8;color:white;padding:7px 14px;border-radius:99px;font-size:13px;font-weight:700}
+h1{margin:14px 0 6px;font-size:34px;color:#b84f7b}
+.subtitle{margin:0;color:#8d6c7b}
+.card{
+  margin-top:18px;background:#fffdfd;border-radius:24px;padding:22px;
+  box-shadow:0 10px 30px #8b587018;border:1px solid #ffe3ed
+}
+.card h2{margin-top:0;color:#b84f7b}
+.message{line-height:1.8;font-size:16px}
+.highlight{background:#fff0f6;padding:14px;border-radius:16px;margin:15px 0}
+.buttons{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:15px}
+button{
+  border:0;border-radius:16px;padding:13px 10px;font-weight:700;
+  color:#8d3f61;background:#ffe0ec;cursor:pointer;transition:.2s;
+  box-shadow:0 5px 12px #b84f7b15
+}
+button:hover{transform:translateY(-2px);background:#ffd1e2}
+button:active{transform:scale(.97)}
+#reply{margin-top:15px;min-height:50px;text-align:center;font-weight:700;color:#a54870}
+.quiz{
+  background:linear-gradient(135deg,#fff5f9,#faf3ff);padding:18px;border-radius:20px
+}
+.option{width:100%;text-align:left;margin:6px 0;background:white}
+.result{font-weight:700;text-align:center;margin-top:12px}
+footer{text-align:center;margin-top:24px;font-size:13px;color:#9b7b89}
+.heart{position:fixed;pointer-events:none;animation:float 3s linear forwards;font-size:22px}
+@keyframes float{from{transform:translateY(0) scale(1);opacity:1}to{transform:translateY(-110vh) scale(1.5);opacity:0}}
+@media(max-width:500px){h1{font-size:28px}.buttons{grid-template-columns:1fr}.card{padding:18px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <section class="hero">
+    <span class="badge">💌 SURAT KECIL UNTUK CHILL</span>
+    <h1>Good Morning, Cantik 🌷</h1>
+    <p class="subtitle">Dibaca pelan-pelan yaa, jangan buru-buru 😋</p>
+  </section>
+
+  <section class="card">
+    <h2>☀️ Pesan Pagi</h2>
+    <div class="message">
+      <p>Good morning, Chilll cantik 🤍</p>
+      <p>Semangat yaa buat hari ini! Jangan lupa senyum, karena senyum Chilll itu kayak tombol <b>ON</b> yang bikin suasana jadi lebih cerah 😋✨</p>
+      <div class="highlight">
+        🌷 Jangan bergadang terus yaa.<br>
+        🥗 Jangan lupa makan.<br>
+        💧 Jangan lupa minum yang cukup.<br>
+        💊 Kalau memang ada obat yang perlu diminum sesuai anjuran, jangan sampai lupa yaa.<br>
+        🫶 Jaga kesehatan dan istirahat yang cukup.
+      </div>
+      <p>Semoga Chilll cepat sembuh dan segera kembali fit. Pelan-pelan aja, yang penting jaga diri dan jangan memaksakan diri kalau lagi kurang enak badan 🤍</p>
+      <p><b>Dan satu lagi...</b> jangan lupa kalau hari ini ada satu orang yang diam-diam berharap Chilll punya hari yang menyenangkan 😋🌸</p>
+    </div>
+
+    <div class="buttons">
+      <button onclick="showMsg('💗 Semangat yaa, Chilll! Hari ini harus lebih banyak senyum.')">💗 Tombol Semangat</button>
+      <button onclick="showMsg('🍚 Sudah makan belum? Kalau belum, ayo makan dulu sebelum sibuk!')">🍚 Pengingat Makan</button>
+      <button onclick="showMsg('🌙 Malam ini jangan kebanyakan bergadang yaa. Kasihan badanmu.')">🌙 Anti Bergadang</button>
+      <button onclick="showMsg('💊 Kalau ada obat dari tenaga kesehatan, jangan lupa ikuti jadwal/anjurannya yaa.')">💊 Pengingat Obat</button>
+      <button onclick="showMsg('🫶 Mode: Chilll harus sehat dan bahagia.')">🫶 Mode Sehat</button>
+      <button onclick="makeHearts()">💖 Kirim Banyak Hati</button>
+    </div>
+    <div id="reply"></div>
+  </section>
+
+  <section class="card">
+    <h2>😋 Gombalan Pagi</h2>
+    <div class="highlight" id="gombal">
+      "Chilll tahu nggak? Matahari pagi aja kalah hangat sama senyum kamu. ☀️😋"
+    </div>
+    <button style="width:100%" onclick="nextGombal()">✨ Gombalan Berikutnya</button>
+  </section>
+
+  <section class="card">
+    <h2>🎀 Kuis Receh Untuk Chilll</h2>
+    <div class="quiz">
+      <p><b>Pertanyaan:</b> Kenapa Chilll harus sarapan?</p>
+      <button class="option" onclick="quiz(1)">A. Biar punya tenaga buat menjalani hari 💪</button>
+      <button class="option" onclick="quiz(0)">B. Biar piringnya nggak kesepian 🍽️</button>
+      <button class="option" onclick="quiz(0)">C. Biar sendok merasa berguna 🥄</button>
+      <button class="option" onclick="quiz(0)">D. Karena nasi sedang memanggil 📣</button>
+      <div id="quizResult" class="result"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>💌 Surat Penutup</h2>
+    <p class="message">
+      Chilll, semoga pesan kecil ini bisa bikin pagi kamu sedikit lebih manis.
+      Nggak perlu membalas panjang-panjang, cukup jaga kesehatan, makan, istirahat,
+      dan jangan lupa senyum hari ini. 🌷
+      <br><br>
+      <b>Semoga cepat sembuh yaa, Cantik. 🤍</b><br>
+      Jangan lupa: sehat dulu, urusan lain belakangan. 😋
+    </p>
+    <button style="width:100%" onclick="openSecret()">🎁 Buka Pesan Rahasia</button>
+    <div id="secret" style="display:none" class="highlight">
+      🤫 Pesan rahasianya:<br>
+      "Kalau hari ini terasa berat, istirahat sebentar. Kamu nggak harus menyelesaikan semuanya sekaligus. 🌷"
+    </div>
+  </section>
+
+  <footer>Made with good vibes 💌 untuk Chilll • Mas Oga 😋</footer>
+</div>
+
+<script>
+const gombals=[
+  "Chilll tahu nggak? Matahari pagi aja kalah hangat sama senyum kamu. ☀️😋",
+  "Kalau semangat itu bisa dikirim lewat tombol, tombol ini sudah dipencet seribu kali buat Chilll. 💗",
+  "Kamu bukan alarm, tapi kenapa tiap pagi selalu berhasil bikin suasana jadi bangun? 😋🌷",
+  "Kalau senyum Chilll punya baterai, kayaknya satu hari penuh nggak perlu charger. 🔋😂",
+  "Kuis hari ini: siapa yang harus lebih banyak istirahat? Jawabannya: Chilll. Karena kesehatan itu nomor satu. 🤍"
+];
+let gi=0;
+function showMsg(text){document.getElementById('reply').textContent=text}
+function nextGombal(){
+  gi=(gi+1)%gombals.length;
+  document.getElementById('gombal').textContent=gombals[gi]
+}
+function quiz(ok){
+  const r=document.getElementById('quizResult');
+  r.textContent=ok?"🎉 Benar! Chilll dapat nilai 100 + bonus senyum 😋💯":"😂 Jawaban receh banget! Coba pilih yang paling masuk akal.";
+}
+function openSecret(){
+  const s=document.getElementById('secret');
+  s.style.display=s.style.display==='none'?'block':'none'
+}
+function makeHearts(){
+  for(let i=0;i<18;i++){
+    const h=document.createElement('div');h.className='heart';h.textContent=['💗','💖','💕','🌷'][Math.floor(Math.random()*4)];
+    h.style.left=Math.random()*100+'vw';h.style.bottom='-30px';h.style.animationDelay=Math.random()*.8+'s';
+    document.body.appendChild(h);setTimeout(()=>h.remove(),3500)
+  }
+}
+</script>
+</body>
+</html>
